@@ -1,0 +1,90 @@
+header {
+    text-align: center;
+    background-color: black;
+}
+
+#he {
+    color: white;
+}
+
+h2 {
+    text-align: center;
+    color: rgb(72, 250, 2);
+}
+
+a {
+    text-decoration: none;
+    color: rgb(84, 154, 93);
+    padding: 10px;
+}
+
+a:hover {
+    color: greenyellow;
+}
+
+/* Div-ka #dd oo cusub */
+#dd {
+    text-align: center;
+    background: linear-gradient(135deg, #924C78, #C77DB0); /* gradient qurux badan */
+    width: 17%;
+    margin-left: 690px; /* lama taabanayo */
+    border: 2px solid black;
+    border-radius: 15px; /* corners wareegsan */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4); /* shadow 3D */
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#dd:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.6);
+}
+
+/* Inputs iyo select gudaha #dd */
+#dd input, #dd #sel {
+    margin: 8px 0;
+    border: 1px solid #330033;
+    border-radius: 8px;
+    width: 90%;
+    padding: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+#dd input:focus, #dd #sel:focus {
+    outline: none;
+    border-color: #72FF5E; /* highlight marka focus */
+    box-shadow: 0 0 5px #72FF5E;
+}
+
+/* Button */
+#in6 {
+    background-color: #72FF5E;
+    border: none;
+    border-radius: 8px;
+    width: 60%;
+    padding: 10px;
+    margin: 10px 0;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+#in6:hover {
+    background-color: #5EE04D;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+#op1 {
+    text-align: center;
+}
+
+#in1 {
+    text-transform: capitalize;
+}
+#inf{
+    background-color: orange;
+    text-align: center;
+}

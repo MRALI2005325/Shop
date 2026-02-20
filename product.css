@@ -1,0 +1,83 @@
+header {
+    text-align: center;
+    background-color: black;
+}
+
+#he {
+    color: white;
+}
+
+h2 {
+    text-align: center;
+    color: rgb(72, 250, 2);
+}
+
+a {
+    text-decoration: none;
+    color: rgb(84, 154, 93);
+    padding: 10px;
+}
+
+a:hover {
+    color: greenyellow;
+}
+
+/* Div-ka #dd - Design 4aad Modern/Sleek */
+#dd {
+    text-align: center;
+    background: #3a3a6e; /* subtle modern gradient */
+    width: 17%;
+    margin-left: 690px; /* lama taabanayo */
+    border: 2px solid #4c4cff;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(76, 76, 255, 0.4);
+    padding: 25px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+}
+
+#dd:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 12px 30px rgba(76, 76, 255, 0.6); /* subtle hover swap */
+}
+
+/* Inputs iyo select gudaha #dd */
+#dd input, #dd #sel {
+    margin: 10px 0;
+    border: 1px solid #4c4cff;
+    border-radius: 10px;
+    width: 90%;
+    padding: 10px;
+    font-size: 14px;
+    background-color: rgba(58, 58, 110, 0.8);
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+/* Button */
+#in6 {
+    background: linear-gradient(90deg, #4c4cff, #6e6eb5);
+    border: none;
+    border-radius: 12px;
+    width: 60%;
+    padding: 12px;
+    margin: 12px 0;
+    cursor: pointer;
+    font-weight: bold;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+#in6:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 20px rgba(76, 76, 255, 0.5);
+}
+
+#op1 {
+    text-align: center;
+}
+
+#in1 {
+    text-transform: capitalize;
+}
